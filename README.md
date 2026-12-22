@@ -152,7 +152,7 @@ Team and advisor details live in `content/about.json` and appear on the About pa
 
 ## Tooling note
 
-The website infrastructure, simulation engine and interface were developed with the help of AI tools. The curriculum, lessons and exercises were written by the project team, who are responsible for their content, except for the 16 exercises for lessons 08, 09, 12, 14, 15 and 18, which were drafted with AI assistance.
+The website infrastructure, simulation engine and interface were developed with the help of AI tools. The curriculum, lessons and exercises were written by the project team, who are responsible for their content, except for the 16 exercises for lessons 08, 09, 12, 14, 15 and 18, which were drafted with AI assistance at the request and under the direction of Trịnh Bùi Quang Minh.
 
 If this project is submitted to a competition or programme with rules about AI tool use, read those rules and disclose accordingly.
 
