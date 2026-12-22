@@ -151,10 +151,7 @@ For visitor counts, enable Vercel Analytics from the Vercel dashboard, or add Um
 Team and advisor details live in `content/about.json` and appear on the About page. The advisors list is currently empty; add an entry there once an advisor has confirmed.
 
 ## Who did what
-
-| | Contribution |
-| --- | --- |
-| **Trịnh Bùi Quang Minh** | Founder & Lead Developer; designed the curriculum, authored the bilingual content and interactive simulations, built and deployed the website, and maintains the repository |
+**Trịnh Bùi Quang Minh** Founder & Lead Developer; designed the curriculum, authored the bilingual content and interactive simulations, built and deployed the website, and maintains the repository
 
 ## Dependency security
 
