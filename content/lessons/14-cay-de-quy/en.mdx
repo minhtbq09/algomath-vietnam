@@ -27,7 +27,7 @@ Let $T(n)$ be the number of calls for `fib(n)`. Then $T(n) = T(n-1) + T(n-2) + 1
 
 $$\varphi = \frac{1 + \sqrt5}{2} \approx 1.618$$
 
-So $T(50) \approx \varphi^{50} \approx 2.5 \times 10^{10}$. Twenty-five billion calls for a result of twelve billion. The tree is enormous, but the number of **distinct values** needed is only 51.
+Counting exactly with the recurrence above, $T(50) = 40\,730\,022\,147 \approx 4.1 \times 10^{10}$. More than forty billion calls for a result of twelve billion. The tree is enormous, but the number of **distinct values** needed is only 51.
 
 That is the precise diagnosis: the tree has $\varphi^n$ nodes but only $n$ distinct values. Everything else is recomputation.
 
@@ -67,7 +67,7 @@ Same problem, same function, but the second tree is far smaller. The green nodes
 ## 5. Pseudocode and Python
 
 ```python
-# Slow: 2.5 x 10^10 calls at n = 50
+# Slow: 4.1 x 10^10 calls at n = 50
 def fib_slow(n):
     if n <= 1:
         return n
