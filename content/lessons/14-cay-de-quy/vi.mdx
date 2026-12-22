@@ -73,7 +73,7 @@ def fib_cham(n):
         return n
     return fib_cham(n - 1) + fib_cham(n - 2)
 
-# Nhanh: thêm bảng ghi nhớ, còn đúng n lời gọi
+# Nhanh: thêm bảng ghi nhớ, chỉ còn 2n - 1 lời gọi
 def fib_nhanh(n, bang=None):
     if bang is None:
         bang = {}
