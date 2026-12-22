@@ -180,8 +180,8 @@
     },
     "hint": { "vi": "Thử các cặp số liên tiếp trong dãy 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89.", "en": "Try consecutive terms of 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89." },
     "solution": {
-      "vi": "Cặp 89 và 55, hai số Fibonacci liên tiếp, cần nhiều bước nhất. Lý do là mỗi phép chia chỉ cho thương bằng 1, nên số giảm chậm nhất có thể. Đây chính là trường hợp xấu nhất của thuật toán Euclid.",
-      "en": "The pair 89 and 55, consecutive Fibonacci numbers, needs the most steps. Every division has quotient 1, so the numbers shrink as slowly as possible. This is exactly the worst case of the Euclidean algorithm."
+      "vi": "Cặp 89 và 55, hai số Fibonacci liên tiếp, cần nhiều bước nhất. Lý do là mỗi phép chia chỉ cho thương bằng 1 ngoại trừ thương cuối, nên số giảm chậm nhất có thể. Đây chính là trường hợp xấu nhất của thuật toán Euclid.",
+      "en": "The pair 89 and 55, consecutive Fibonacci numbers, needs the most steps. Every division has quotient 1 except the last quotient, so the numbers shrink as slowly as possible. This is exactly the worst case of the Euclidean algorithm."
     }
   },
   {
