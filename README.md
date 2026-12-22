@@ -153,7 +153,7 @@ Team and advisor details live in `content/about.json` and appear on the About pa
 ## Who did what
 | | Contribution |
 | --- | --- |
-| **Trịnh Bùi Quang Minh** | Founder & Developer; designed the curriculum, authored the bilingual content and interactive simulations, built and deployed the website, and maintains the repository |
+| **Trịnh Bùi Quang Minh** | Founder; designed the curriculum, wrote the 20 lessons and 44 exercises, directed the development of the website and simulations, and maintains the repository |
 
 *Note: AI tools helped develop the website, simulation engine and interface, drafted 16 of the 60 exercises, and helped check and correct some content. The 20 lessons and the other 44 exercises were written by Trịnh Bùi Quang Minh.*
 
