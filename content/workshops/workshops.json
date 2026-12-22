@@ -2,7 +2,7 @@
   {
     "id": "W1",
     "status": "planned",
-    "date": "Tuần 11 / Week 11",
+    "date": "Sẽ thông báo sau / To be announced",
     "title": {
       "vi": "Từ tư duy Toán đến thuật toán",
       "en": "From Mathematical Thinking to Algorithms"
@@ -24,7 +24,7 @@
   {
     "id": "W2",
     "status": "planned",
-    "date": "Tuần 13 / Week 13",
+    "date": "Sẽ thông báo sau / To be announced",
     "title": { "vi": "Khám phá đồ thị", "en": "Discovering Graphs" },
     "summary": {
       "vi": "Đồ thị xuất hiện ở khắp nơi trong đời sống trước khi nó xuất hiện trong sách lập trình. Buổi này đi từ bài toán quan hệ quen thuộc đến BFS và DFS, kết thúc bằng bài thực hành tìm đường ngắn nhất trong mê cung.",
@@ -42,7 +42,7 @@
   {
     "id": "W3",
     "status": "planned",
-    "date": "Tuần 14 / Week 14",
+    "date": "Sẽ thông báo sau / To be announced",
     "title": { "vi": "Đệ quy và quy hoạch động", "en": "Recursion and Dynamic Programming" },
     "summary": {
       "vi": "Quy nạp toán học và đệ quy là hai cách gọi tên của cùng một ý tưởng. Buổi cuối đi từ quy nạp tới đệ quy, chỉ ra chỗ đệ quy tính lặp lại, rồi xây một bảng quy hoạch động đơn giản.",
