@@ -44,7 +44,6 @@
       "en": "No. Colour the board alternately: every domino covers exactly one dark and one light square, so 31 dominoes cover 31 of each. But two opposite corners always share a colour, so after removal there are 30 of one colour and 32 of the other. The counts do not match, so no tiling exists. This is the invariant at its most powerful: proving something impossible without trying any arrangement."
     }
   },
-
   {
     "id": "L04-E1",
     "lesson": "04-phep-chia-co-du",
@@ -84,7 +83,6 @@
       "en": "Since 10 ≡ −1 (mod 11), we get 10^k ≡ (−1)^k (mod 11). A number is the sum of its digits times powers of 10, so it is congruent to the digits with alternating signs, which is the alternating sum. Either both are divisible by 11 or neither is. The rules for 3 and 9 follow identically, using 10 ≡ 1 instead."
     }
   },
-
   {
     "id": "L06-E1",
     "lesson": "06-luy-thua-nhanh",
@@ -124,7 +122,6 @@
       "en": "Let M be the 2×2 matrix with first row (1, 1) and second row (1, 0). Then M times the column vector (F(n), F(n−1)) gives (F(n+1), F(n)). Iterating n times means computing M to the power n, and matrix powers admit the same repeated-squaring algorithm because matrix multiplication is associative. The cost is O(log n) matrix multiplications, each 8 scalar multiplications. The lesson: the algorithm never depended on the objects being numbers, only on the multiplication being associative."
     }
   },
-
   {
     "id": "L07-E1",
     "lesson": "07-sang-eratosthenes",
@@ -167,7 +164,114 @@
       "en": "Change one line: when striking k during p's pass, write p only if the cell is still empty. Because the primes p are processed in increasing order, the first value written is the smallest prime factor. Such a table factors any number in O(log n) by repeatedly dividing by its smallest factor, instead of trial division up to the square root each time. Very useful when factoring millions of numbers."
     }
   },
-
+  {
+    "id": "L08-E1",
+    "lesson": "08-tu-quan-he-den-do-thi",
+    "topic": "Đồ thị",
+    "difficulty": "easy",
+    "statement": {
+      "vi": "Một nhóm có 9 người, quan hệ quen biết là hai chiều. Có thể xảy ra trường hợp mỗi người quen đúng 3 người khác trong nhóm không?",
+      "en": "In a group of 9 people, knowing each other is mutual. Can it happen that everyone knows exactly 3 others in the group?"
+    },
+    "hint": {
+      "vi": "Coi mỗi người là một đỉnh rồi tính tổng bậc của mọi đỉnh. Bổ đề bắt tay nói gì về tổng đó?",
+      "en": "Treat each person as a vertex and add up all the degrees. What does the handshake lemma say about that sum?"
+    },
+    "solution": {
+      "vi": "Không thể. Nếu mỗi người quen đúng 3 người thì tổng bậc là 9 × 3 = 27. Theo bổ đề bắt tay, tổng bậc bằng hai lần số cạnh nên phải là số chẵn, mà 27 là số lẻ. Chú ý ta không cần thử một cách nối nào: một đại lượng đếm được đã loại bỏ mọi khả năng cùng lúc.",
+      "en": "No. If everyone knew exactly 3 others, the degrees would sum to 9 × 3 = 27. By the handshake lemma that sum is twice the number of edges, so it must be even, and 27 is odd. Notice that we never tried a single arrangement: one counted quantity ruled out all of them at once."
+    }
+  },
+  {
+    "id": "L08-E2",
+    "lesson": "08-tu-quan-he-den-do-thi",
+    "topic": "Đồ thị",
+    "difficulty": "medium",
+    "statement": {
+      "vi": "Một trường cần xếp lịch thi 5 môn: Toán, Lý, Hoá, Anh, Văn. Các cặp môn có học sinh chung là Toán–Lý, Toán–Hoá, Lý–Hoá, Hoá–Anh, Anh–Văn. Hai môn có học sinh chung không được thi cùng ca. Hãy mô hình hoá thành đồ thị rồi tìm số ca thi ít nhất.",
+      "en": "A school must schedule 5 exams: Maths, Physics, Chemistry, English, Literature. The pairs sharing at least one student are Maths–Physics, Maths–Chemistry, Physics–Chemistry, Chemistry–English, English–Literature. Two exams that share a student cannot be in the same slot. Model this as a graph and find the fewest slots needed."
+    },
+    "hint": {
+      "vi": "Đỉnh là môn thi, cạnh nối hai môn có học sinh chung. Tìm ba môn đôi một nối với nhau.",
+      "en": "Vertices are exams, and an edge joins two exams that share a student. Look for three exams that are all joined to each other."
+    },
+    "solution": {
+      "vi": "Cần ít nhất 3 ca. Chặn dưới: Toán, Lý, Hoá đôi một có cạnh nên phải nằm ở ba ca khác nhau. Cách xếp đạt 3 ca: ca 1 gồm Toán và Anh, ca 2 gồm Lý và Văn, ca 3 gồm Hoá, và không ca nào chứa hai môn có cạnh nối. Lời giải cần đủ cả hai nửa: chứng minh không thể ít hơn 3, và chỉ ra một cách đạt đúng 3. Bài toán này có tên là tô màu đồ thị, mỗi ca thi là một màu.",
+      "en": "At least 3 slots. Lower bound: Maths, Physics and Chemistry are pairwise joined, so they need three different slots. A schedule that achieves 3: slot 1 has Maths and English, slot 2 has Physics and Literature, slot 3 has Chemistry, and no slot contains two joined exams. A full solution needs both halves: a proof that fewer than 3 is impossible, and an arrangement that reaches 3. This problem is called graph colouring, with each slot playing the role of a colour."
+    }
+  },
+  {
+    "id": "L08-E3",
+    "lesson": "08-tu-quan-he-den-do-thi",
+    "topic": "Đồ thị",
+    "difficulty": "hard",
+    "statement": {
+      "vi": "Chứng minh rằng trong mọi nhóm có ít nhất 2 người, luôn có hai người có cùng số người quen trong nhóm. Quan hệ quen biết là hai chiều.",
+      "en": "Prove that in every group of at least 2 people, two of them know the same number of people within the group. Knowing each other is mutual."
+    },
+    "hint": {
+      "vi": "Với n người, bậc của mỗi đỉnh nhận những giá trị nào? Bậc 0 và bậc n−1 có thể cùng xuất hiện không?",
+      "en": "With n people, which values can a degree take? Can degree 0 and degree n−1 both occur?"
+    },
+    "solution": {
+      "vi": "Gọi n là số người. Bậc của mỗi đỉnh nằm trong các giá trị 0, 1, ..., n−1, tức n giá trị cho n đỉnh, nên chưa dùng được nguyên lý Dirichlet ngay. Nhưng bậc 0 và bậc n−1 không thể cùng xuất hiện: người có bậc n−1 quen tất cả mọi người, nên không còn ai có bậc 0. Vậy thực tế chỉ có nhiều nhất n−1 giá trị khác nhau cho n người, và theo nguyên lý Dirichlet có hai người cùng bậc. Bước quyết định là nhận ra hai giá trị ở hai đầu loại trừ nhau.",
+      "en": "Let n be the number of people. Every degree is one of 0, 1, ..., n−1, which is n values for n vertices, so the pigeonhole principle does not apply yet. But degrees 0 and n−1 cannot both occur: someone of degree n−1 knows everybody, so nobody is left with degree 0. That leaves at most n−1 distinct values for n people, and by the pigeonhole principle two people share a degree. The decisive step is noticing that the two extreme values exclude each other."
+    }
+  },
+  {
+    "id": "L09-E1",
+    "lesson": "09-bieu-dien-graph",
+    "topic": "Đồ thị",
+    "difficulty": "easy",
+    "statement": {
+      "vi": "Cho đồ thị vô hướng 4 đỉnh 0, 1, 2, 3 với các cạnh 0–1, 0–2, 1–2, 2–3. Viết ma trận kề và danh sách kề. Từ mỗi cách biểu diễn, đọc ra bậc của đỉnh 2 như thế nào?",
+      "en": "An undirected graph has vertices 0, 1, 2, 3 and edges 0–1, 0–2, 1–2, 2–3. Write its adjacency matrix and adjacency list. How do you read the degree of vertex 2 from each representation?"
+    },
+    "hint": {
+      "vi": "Đồ thị vô hướng nên mỗi cạnh được ghi hai lần, ở cả hai chiều.",
+      "en": "The graph is undirected, so every edge is recorded twice, once in each direction."
+    },
+    "solution": {
+      "vi": "Ma trận kề theo từng hàng: hàng 0 là 0 1 1 0, hàng 1 là 1 0 1 0, hàng 2 là 1 1 0 1, hàng 3 là 0 0 1 0. Danh sách kề: 0 → [1, 2], 1 → [0, 2], 2 → [0, 1, 3], 3 → [2]. Bậc của đỉnh 2 là 3: với ma trận, cộng các số ở hàng 2, phải đọc đủ 4 ô; với danh sách kề, lấy độ dài danh sách của đỉnh 2. Ma trận đối xứng qua đường chéo chính vì đồ thị vô hướng, đó cũng là cách nhanh để tự kiểm tra mình có ghi thiếu chiều nào không.",
+      "en": "The adjacency matrix row by row: row 0 is 0 1 1 0, row 1 is 1 0 1 0, row 2 is 1 1 0 1, row 3 is 0 0 1 0. The adjacency list: 0 → [1, 2], 1 → [0, 2], 2 → [0, 1, 3], 3 → [2]. Vertex 2 has degree 3: with the matrix, add the entries of row 2, reading all 4 cells; with the list, take the length of vertex 2's list. The matrix is symmetric about its main diagonal because the graph is undirected, which is also a quick check that you did not forget a direction."
+    }
+  },
+  {
+    "id": "L09-E2",
+    "lesson": "09-bieu-dien-graph",
+    "topic": "Đồ thị",
+    "difficulty": "medium",
+    "statement": {
+      "vi": "Một đồ thị vô hướng có 2000 đỉnh và 6000 cạnh. (a) Ma trận kề có bao nhiêu ô, danh sách kề lưu tổng cộng bao nhiêu mục? (b) Nếu chương trình chủ yếu duyệt các đỉnh kề để chạy BFS thì nên chọn cách nào? (c) Nếu chương trình chỉ hỏi hàng triệu lần \"u và v có nối nhau không\" thì sao?",
+      "en": "An undirected graph has 2000 vertices and 6000 edges. (a) How many cells does the adjacency matrix have, and how many entries does the adjacency list store in total? (b) If the program mostly walks through neighbours to run BFS, which should you choose? (c) What if it only asks \"are u and v connected by an edge?\" millions of times?"
+    },
+    "hint": {
+      "vi": "Tính n² và 2m. Sau đó xem bảng chi phí ở mục 2 của bài học, mỗi loại câu hỏi ứng với một dòng.",
+      "en": "Compute n² and 2m. Then look at the cost table in section 2 of the lesson, where each kind of question has its own row."
+    },
+    "solution": {
+      "vi": "(a) Ma trận kề có 2000 × 2000 = 4 000 000 ô. Danh sách kề có 2 × 6000 = 12 000 mục, vì mỗi cạnh ghi ở hai đầu. (b) Chọn danh sách kề: BFS trên danh sách kề tốn O(n + m), khoảng 14 000 thao tác, còn trên ma trận tốn O(n²), khoảng 4 triệu. (c) Ma trận kề hợp lý, vì mỗi câu hỏi trả lời trong O(1) và 4 triệu ô chỉ cỡ 4 MB nếu mỗi ô 1 byte, máy nào cũng chứa được. Cùng một đồ thị mà hai câu trả lời khác nhau: lựa chọn phụ thuộc vào cách dữ liệu được hỏi, không chỉ vào đồ thị thưa hay dày.",
+      "en": "(a) The matrix has 2000 × 2000 = 4,000,000 cells. The list has 2 × 6000 = 12,000 entries, since each edge is stored at both ends. (b) Choose the adjacency list: BFS on it costs O(n + m), about 14,000 operations, against O(n²), about 4 million, on the matrix. (c) The matrix is reasonable, because each question takes O(1) and 4 million cells is only about 4 MB at 1 byte each, which any machine can hold. The same graph gives two different answers: the choice depends on how the data will be queried, not only on whether the graph is sparse or dense."
+    }
+  },
+  {
+    "id": "L09-E3",
+    "lesson": "09-bieu-dien-graph",
+    "topic": "Đồ thị",
+    "difficulty": "hard",
+    "statement": {
+      "vi": "Gọi A là ma trận kề của một đồ thị vô hướng, không có cạnh nối một đỉnh với chính nó. Xét ma trận B = A × A. Ô B[i][j] với i khác j đếm cái gì? Các ô trên đường chéo B[i][i] đếm cái gì? Kiểm tra lại với đồ thị ở bài L09-E1.",
+      "en": "Let A be the adjacency matrix of an undirected graph with no edge from a vertex to itself. Consider B = A × A. What does B[i][j] count when i and j differ? What do the diagonal entries B[i][i] count? Check your answer on the graph from exercise L09-E1."
+    },
+    "hint": {
+      "vi": "B[i][j] là tổng theo k của A[i][k] × A[k][j]. Tích này bằng 1 khi nào?",
+      "en": "B[i][j] is the sum over k of A[i][k] × A[k][j]. When does that product equal 1?"
+    },
+    "solution": {
+      "vi": "Tích A[i][k] × A[k][j] bằng 1 đúng khi k nối với cả i và j, còn lại bằng 0. Vậy với i khác j, B[i][j] là số đỉnh kề chung của i và j, cũng là số cách đi từ i tới j bằng đúng 2 bước. Khi i = j, tích bằng 1 đúng khi k kề với i, nên B[i][i] là bậc của đỉnh i. Với đồ thị L09-E1, B theo từng hàng là: 2 1 1 1, 1 2 1 1, 1 1 3 0, 1 1 0 1. Đường chéo 2, 2, 3, 1 đúng là bậc của bốn đỉnh, và B[0][3] = 1 vì 0 và 3 có đúng một đỉnh kề chung là đỉnh 2. Tổng quát, luỹ thừa k của A đếm số cách đi bằng đúng k bước: phép nhân ma trận tự nó đã là một phép đếm trên đồ thị.",
+      "en": "The product A[i][k] × A[k][j] is 1 exactly when k is joined to both i and j, and 0 otherwise. So for i different from j, B[i][j] is the number of common neighbours of i and j, which is also the number of ways to walk from i to j in exactly 2 steps. When i = j the product is 1 exactly when k is a neighbour of i, so B[i][i] is the degree of i. For the graph in L09-E1, the rows of B are: 2 1 1 1, 1 2 1 1, 1 1 3 0, 1 1 0 1. The diagonal 2, 2, 3, 1 gives the four degrees, and B[0][3] = 1 because 0 and 3 have exactly one common neighbour, vertex 2. In general, the k-th power of A counts walks of exactly k steps: matrix multiplication is itself a way of counting on a graph."
+    }
+  },
   {
     "id": "L11-E1",
     "lesson": "11-dfs-va-lien-thong",
@@ -213,7 +317,60 @@
       "en": "DFS dives deep along one branch before backtracking, so the recursion depth can reach the number of cells, a million. Each level takes a frame on the call stack, which typically holds only a few thousand. BFS does not have this problem because it uses a loop with a queue on the heap, not the call stack. The fix for DFS is an explicit-stack version, exactly the one used in the simulation."
     }
   },
-
+  {
+    "id": "L12-E1",
+    "lesson": "12-duong-di-ngan-nhat",
+    "topic": "Đồ thị",
+    "difficulty": "easy",
+    "statement": {
+      "vi": "Đồ thị vô hướng có các cạnh S–A nặng 4, S–B nặng 1, A–B nặng 2, A–C nặng 1, B–C nặng 5. Chạy tay Dijkstra từ S. Ghi thứ tự các đỉnh được chốt và khoảng cách cuối cùng của mỗi đỉnh.",
+      "en": "An undirected graph has edges S–A of weight 4, S–B of weight 1, A–B of weight 2, A–C of weight 1 and B–C of weight 5. Run Dijkstra from S by hand. Record the order in which vertices are settled and the final distance of each."
+    },
+    "hint": {
+      "vi": "Kẻ bảng khoảng cách tạm thời. Mỗi bước chọn đỉnh chưa chốt có số nhỏ nhất, rồi mới cập nhật các đỉnh kề nó.",
+      "en": "Keep a table of tentative distances. At each step pick the unsettled vertex with the smallest value, and only then update its neighbours."
+    },
+    "solution": {
+      "vi": "Bắt đầu: S = 0. Chốt S: A = 4, B = 1. Chốt B (1): qua B tới A mất 1 + 2 = 3, nhỏ hơn 4 nên A = 3; tới C mất 1 + 5 = 6 nên C = 6. Chốt A (3): tới C mất 3 + 1 = 4, nhỏ hơn 6 nên C = 4. Chốt C (4). Thứ tự chốt là S, B, A, C với khoảng cách 0, 1, 3, 4. Đường ngắn nhất tới C là S–B–A–C, đi qua nhiều đỉnh nhất nhưng tổng lại nhỏ nhất, đúng trường hợp BFS sẽ chọn sai.",
+      "en": "Start: S = 0. Settle S: A = 4, B = 1. Settle B (1): reaching A through B costs 1 + 2 = 3, less than 4, so A = 3; reaching C costs 1 + 5 = 6, so C = 6. Settle A (3): reaching C costs 3 + 1 = 4, less than 6, so C = 4. Settle C (4). The order is S, B, A, C with distances 0, 1, 3, 4. The shortest path to C is S–B–A–C, which visits the most vertices yet has the smallest total, exactly the case where BFS would choose wrongly."
+    }
+  },
+  {
+    "id": "L12-E2",
+    "lesson": "12-duong-di-ngan-nhat",
+    "topic": "Đồ thị",
+    "difficulty": "medium",
+    "statement": {
+      "vi": "Đồ thị có hướng gồm các cạnh S→A nặng 2, S→B nặng 3, B→A nặng −2, A→C nặng 1. Chạy Dijkstra theo các bước ở mục 3, trong đó mỗi đỉnh chỉ được xử lý một lần. Kết quả tại C có đúng không? Lập luận trong bài học hỏng ở câu nào?",
+      "en": "A directed graph has edges S→A of weight 2, S→B of weight 3, B→A of weight −2 and A→C of weight 1. Run Dijkstra following the steps in section 3, where each vertex is processed only once. Is the result at C correct? Which sentence of the argument in the lesson breaks?"
+    },
+    "hint": {
+      "vi": "Đỉnh A được xử lý trước B. Sau đó có một đường tới A ngắn hơn xuất hiện, nhưng A đã xử lý xong rồi.",
+      "en": "A is processed before B. A shorter path to A then appears, but A has already been dealt with."
+    },
+    "solution": {
+      "vi": "Xử lý S: A = 2, B = 3. Xử lý A (2): C = 3. Xử lý B (3): tới A chỉ mất 3 − 2 = 1, nhưng A đã xử lý nên thay đổi này không được truyền tiếp sang C. Thuật toán báo C = 3, trong khi đường S→B→A→C chỉ dài 3 − 2 + 1 = 2, nên kết quả sai. Câu bị hỏng là \"cộng thêm một trọng số không âm thì chỉ có thể lớn hơn nữa\": với cạnh âm, đi qua đỉnh xa hơn vẫn có thể tới gần hơn. Lưu ý: đoạn Python ở mục 5 cho phép đưa một đỉnh vào hàng đợi lại nên tình cờ vẫn ra 2 ở ví dụ này, nhưng khi đó cận O((n + m) log n) không còn được đảm bảo, và nếu có chu trình âm thì nó chạy mãi.",
+      "en": "Process S: A = 2, B = 3. Process A (2): C = 3. Process B (3): reaching A now costs only 3 − 2 = 1, but A is already processed, so the change is never passed on to C. The algorithm reports C = 3, while the path S→B→A→C has length only 3 − 2 + 1 = 2, so the result is wrong. The step that breaks is the claim that adding a non-negative weight can only make the distance larger: with a negative edge, going through a farther vertex can still bring you closer. Note: the Python code in section 5 allows a vertex to re-enter the queue, so it happens to return 2 here, but the O((n + m) log n) bound is then no longer guaranteed, and with a negative cycle it runs forever."
+    }
+  },
+  {
+    "id": "L12-E3",
+    "lesson": "12-duong-di-ngan-nhat",
+    "topic": "Đồ thị",
+    "difficulty": "hard",
+    "statement": {
+      "vi": "Trong một mạng máy tính, mỗi đường truyền có xác suất hoạt động p với 0 < p ≤ 1, các đường truyền độc lập với nhau. Độ tin cậy của một tuyến là tích các xác suất trên tuyến đó. Hãy sửa Dijkstra để tìm tuyến đáng tin cậy nhất từ S tới T, và giải thích vì sao nó đúng. Áp dụng với S–A là 0,9, A–T là 0,8, S–T là 0,7.",
+      "en": "In a computer network each link works with probability p, where 0 < p ≤ 1, independently of the others. The reliability of a route is the product of the probabilities along it. Modify Dijkstra to find the most reliable route from S to T, and explain why it is correct. Apply it to S–A with 0.9, A–T with 0.8 and S–T with 0.7."
+    },
+    "hint": {
+      "vi": "Dijkstra đúng vì đi thêm một cạnh không bao giờ làm khoảng cách giảm. Khi nhân với một số không quá 1, điều tương tự là gì?",
+      "en": "Dijkstra works because taking one more edge never decreases the distance. What is the matching statement when you multiply by a number that is at most 1?"
+    },
+    "solution": {
+      "vi": "Đổi ba chỗ: đặt r(S) = 1 và mọi đỉnh khác bằng 0; mỗi bước chọn đỉnh chưa xử lý có r LỚN nhất; cập nhật r(v) = max(r(v), r(u) × p). Vì p ≤ 1 nên đi thêm một cạnh không bao giờ làm r tăng. Do đó đỉnh chưa xử lý có r lớn nhất không thể được cải thiện qua một đỉnh chưa xử lý khác, đúng lập luận của bản gốc với chiều bất đẳng thức đảo lại. Ví dụ: từ S có r(A) = 0,9 và r(T) = 0,7. Xử lý A: qua A tới T được 0,9 × 0,8 = 0,72, lớn hơn 0,7. Tuyến tốt nhất là S–A–T với độ tin cậy 0,72. Cách nhìn khác: đặt trọng số w = −log p, là số không âm vì p ≤ 1; logarit biến tích thành tổng, và bài toán trở lại đúng Dijkstra ban đầu.",
+      "en": "Change three things: set r(S) = 1 and every other vertex to 0; at each step pick the unprocessed vertex with the LARGEST r; update r(v) = max(r(v), r(u) × p). Since p ≤ 1, taking one more edge never increases r. So the unprocessed vertex with the largest r cannot be improved through another unprocessed vertex, which is the original argument with the inequality reversed. Example: from S we get r(A) = 0.9 and r(T) = 0.7. Process A: reaching T through A gives 0.9 × 0.8 = 0.72, more than 0.7. The best route is S–A–T with reliability 0.72. Another view: set the weight w = −log p, which is non-negative because p ≤ 1; the logarithm turns products into sums, and the problem becomes ordinary Dijkstra again."
+    }
+  },
   {
     "id": "L13-E1",
     "lesson": "13-de-quy-tu-quy-nap",
@@ -256,7 +413,96 @@
       "en": "The first element has two options, in or out, then recurse on the rest: `def subsets(a): return [[]] if not a else [s for t in subsets(a[1:]) for s in ([a[0]] + t, t)]`. There are 2^n subsets because each recursion level doubles the result count and the tree has n levels. This is a clean case where the number of solutions and the shape of the recursion tree are the same fact stated twice."
     }
   },
-
+  {
+    "id": "L14-E1",
+    "lesson": "14-cay-de-quy",
+    "topic": "Đệ quy",
+    "difficulty": "easy",
+    "statement": {
+      "vi": "Vẽ cây đệ quy của fib(4) theo định nghĩa ở mục 1, chưa dùng bảng ghi nhớ. Có tất cả bao nhiêu lời gọi, và fib(2) được tính mấy lần?",
+      "en": "Draw the recursion tree of fib(4) using the definition in section 1, without a memo table. How many calls are there in total, and how many times is fib(2) computed?"
+    },
+    "hint": {
+      "vi": "Mỗi nút fib(n) với n ≥ 2 có hai nhánh là fib(n−1) và fib(n−2). Các nút fib(1) và fib(0) là lá. Nhớ đếm cả nút gốc.",
+      "en": "Each node fib(n) with n ≥ 2 has two branches, fib(n−1) and fib(n−2). The nodes fib(1) and fib(0) are leaves. Remember to count the root."
+    },
+    "solution": {
+      "vi": "Có 9 lời gọi: fib(4) một lần, fib(3) một lần, fib(2) hai lần, fib(1) ba lần, fib(0) hai lần. fib(2) được tính hai lần: một lần là nhánh phải của fib(4), một lần nằm bên trong fib(3). Chỉ có 5 giá trị khác nhau cần biết mà phải gọi tới 9 lần. Với n = 4 thì chênh lệch chưa đáng kể, nhưng khoảng cách này tăng theo cấp số nhân.",
+      "en": "There are 9 calls: fib(4) once, fib(3) once, fib(2) twice, fib(1) three times, fib(0) twice. fib(2) is computed twice: once as the right branch of fib(4), and once inside fib(3). Only 5 distinct values are needed, yet it takes 9 calls. The gap is small at n = 4, but it grows exponentially."
+    }
+  },
+  {
+    "id": "L14-E2",
+    "lesson": "14-cay-de-quy",
+    "topic": "Đệ quy",
+    "difficulty": "medium",
+    "statement": {
+      "vi": "Để tìm số lớn nhất trong dãy n số, một hàm đệ quy chia dãy làm hai nửa, tìm số lớn nhất của mỗi nửa rồi so sánh hai kết quả. Dùng cây đệ quy để tính số lời gọi khi n = 8, rồi suy ra độ phức tạp tổng quát. Cách này có nhanh hơn duyệt một lượt không?",
+      "en": "To find the largest of n numbers, a recursive function splits the list in half, finds the largest of each half and compares the two. Use the recursion tree to count the calls for n = 8, then deduce the general complexity. Is this faster than a single pass?"
+    },
+    "hint": {
+      "vi": "Đếm số nút ở từng mức: 1, 2, 4, 8. Mỗi nút chỉ tốn thêm một phép so sánh, khác với sắp xếp trộn.",
+      "en": "Count the nodes on each level: 1, 2, 4, 8. Each node costs only one extra comparison, unlike merge sort."
+    },
+    "solution": {
+      "vi": "Với n = 8 cây có 4 mức với 1, 2, 4, 8 nút, tổng cộng 15 lời gọi. Tổng quát, cây có n lá và n − 1 nút trong, tức 2n − 1 lời gọi, mỗi lời gọi tốn O(1), nên độ phức tạp là O(n). Không nhanh hơn duyệt một lượt: số phép so sánh là n − 1, bằng đúng cách duyệt thường, lại tốn thêm chi phí gọi hàm. So sánh với dòng T(n) = 2T(n/2) + O(n) trong bảng ở mục 3: hình dạng cây giống hệt nhau, nhưng ở đây mỗi nút chỉ tốn O(1) nên mất đi thừa số log n. Chia đôi tự nó không làm thuật toán nhanh lên, nó chỉ có ích khi giúp ta bỏ qua được một phần công việc, như tìm kiếm nhị phân.",
+      "en": "For n = 8 the tree has 4 levels with 1, 2, 4, 8 nodes, 15 calls in total. In general the tree has n leaves and n − 1 internal nodes, so 2n − 1 calls at O(1) each, giving O(n). It is not faster than a single pass: it makes n − 1 comparisons, exactly as many as scanning, plus the overhead of the calls. Compare the row T(n) = 2T(n/2) + O(n) in the table of section 3: the tree has the same shape, but here each node costs only O(1), so the log n factor disappears. Splitting in half does not make an algorithm faster by itself; it helps only when it lets you skip part of the work, as binary search does."
+    }
+  },
+  {
+    "id": "L14-E3",
+    "lesson": "14-cay-de-quy",
+    "topic": "Đệ quy",
+    "difficulty": "hard",
+    "statement": {
+      "vi": "Gọi T(n) là số lời gọi khi tính fib(n) không ghi nhớ, với T(0) = T(1) = 1 và T(n) = T(n−1) + T(n−2) + 1. Đặt F(0) = 0, F(1) = 1 là dãy Fibonacci. Chứng minh T(n) = 2F(n+1) − 1, rồi tính T(20), biết F(21) = 10946.",
+      "en": "Let T(n) be the number of calls made to compute fib(n) without a memo table, so T(0) = T(1) = 1 and T(n) = T(n−1) + T(n−2) + 1. Let F be the Fibonacci sequence with F(0) = 0 and F(1) = 1. Prove that T(n) = 2F(n+1) − 1, then compute T(20), given F(21) = 10946."
+    },
+    "hint": {
+      "vi": "Quy nạp mạnh: cần kiểm tra hai trường hợp cơ sở, vì bước quy nạp dùng tới cả n−1 và n−2.",
+      "en": "Use strong induction: check two base cases, because the inductive step uses both n−1 and n−2."
+    },
+    "solution": {
+      "vi": "Cơ sở: T(0) = 1 = 2F(1) − 1 và T(1) = 1 = 2F(2) − 1, đúng vì F(1) = F(2) = 1. Bước quy nạp: với n ≥ 2, giả sử công thức đúng với n−1 và n−2. Khi đó T(n) = (2F(n) − 1) + (2F(n−1) − 1) + 1 = 2(F(n) + F(n−1)) − 1 = 2F(n+1) − 1. Vậy T(20) = 2 × 10946 − 1 = 21891 lời gọi, trong khi chỉ có 21 giá trị khác nhau từ fib(0) tới fib(20). Điều đẹp ở đây: chi phí của việc tính Fibonacci một cách ngây thơ lại chính là một số Fibonacci, và đó là bằng chứng chính xác cho tốc độ tăng cấp số nhân nêu trong bài.",
+      "en": "Base cases: T(0) = 1 = 2F(1) − 1 and T(1) = 1 = 2F(2) − 1, true because F(1) = F(2) = 1. Inductive step: for n ≥ 2, assume the formula holds for n−1 and n−2. Then T(n) = (2F(n) − 1) + (2F(n−1) − 1) + 1 = 2(F(n) + F(n−1)) − 1 = 2F(n+1) − 1. So T(20) = 2 × 10946 − 1 = 21891 calls, although there are only 21 distinct values from fib(0) to fib(20). The elegant part: the cost of computing Fibonacci naively is itself given by a Fibonacci number, which proves precisely the exponential growth described in the lesson."
+    }
+  },
+  {
+    "id": "L15-E1",
+    "lesson": "15-quay-lui",
+    "topic": "Đệ quy",
+    "difficulty": "medium",
+    "statement": {
+      "vi": "Chạy tay thuật toán quay lui cho bài toán 4 quân hậu trên bàn cờ 4×4, với quân ở cột 1 đặt tại hàng 1. Ghi lại từng lần bế tắc và lần lùi. Có nghiệm nào bắt đầu như vậy không?",
+      "en": "Run backtracking by hand for 4 queens on a 4×4 board, with the queen in column 1 placed in row 1. Record every dead end and every step back. Is there a solution that starts this way?"
+    },
+    "hint": {
+      "vi": "Ở cột 2 chỉ còn hàng 3 và hàng 4 là hợp lệ. Xét hết nhánh thứ nhất rồi mới lùi lại sang nhánh thứ hai.",
+      "en": "In column 2 only rows 3 and 4 are allowed. Finish the first branch completely before stepping back to the second."
+    },
+    "solution": {
+      "vi": "Nhánh 1: cột 2 đặt hàng 3. Ở cột 3, hàng 1 và 3 bị trùng hàng, hàng 2 và 4 bị quân ở cột 2 ăn chéo, nên bế tắc và lùi về cột 2. Nhánh 2: cột 2 đặt hàng 4. Ở cột 3 chỉ hàng 2 hợp lệ. Sang cột 4, hàng 1, 2, 4 trùng hàng, hàng 3 bị quân ở cột 3 ăn chéo, nên bế tắc. Cột 2 đã hết lựa chọn, vậy không có nghiệm nào có quân ở cột 1 đặt tại hàng 1. Theo đối xứng, bắt đầu ở hàng 4 cũng không có nghiệm. Hai nghiệm của bài toán, viết theo hàng của từng cột, là 2 4 1 3 và 3 1 4 2. Hãy để ý nhánh 1 bị cắt ngay ở cột 3, ta không cần thử một ô nào của cột 4.",
+      "en": "Branch 1: column 2 takes row 3. In column 3, rows 1 and 3 are already used, and rows 2 and 4 are attacked diagonally by the queen in column 2, so it is a dead end and we step back to column 2. Branch 2: column 2 takes row 4. In column 3 only row 2 is allowed. In column 4, rows 1, 2 and 4 are used, and row 3 is attacked diagonally by the queen in column 3, so it is a dead end. Column 2 has no options left, so no solution has the first queen in row 1. By symmetry, none starts in row 4 either. The two solutions, written as the row used in each column, are 2 4 1 3 and 3 1 4 2. Notice that branch 1 is cut at column 3, without trying a single square of column 4."
+    }
+  },
+  {
+    "id": "L15-E2",
+    "lesson": "15-quay-lui",
+    "topic": "Đệ quy",
+    "difficulty": "hard",
+    "statement": {
+      "vi": "Cho các số 3, 5, 6, 7, 8. Tìm mọi tập con có tổng bằng 15 bằng quay lui. Hãy nêu rõ trạng thái, lựa chọn, và hai điều kiện cắt nhánh khác nhau. Điều kiện nào sẽ sai nếu dãy có số âm?",
+      "en": "Given the numbers 3, 5, 6, 7, 8, use backtracking to find every subset whose sum is 15. State clearly the state, the choices, and two different pruning conditions. Which of them would fail if the list contained negative numbers?"
+    },
+    "hint": {
+      "vi": "Với mỗi số chỉ có hai lựa chọn: lấy hoặc bỏ. Một điều kiện cắt khi tổng đã quá lớn, điều kiện kia cắt khi dù lấy hết phần còn lại vẫn không đủ.",
+      "en": "Each number offers two choices: take it or skip it. One condition cuts when the sum is already too large, the other when even taking everything left is not enough."
+    },
+    "solution": {
+      "vi": "Trạng thái: đang xét số thứ i, tổng hiện tại là t. Lựa chọn: lấy số thứ i hoặc bỏ qua. Cắt nhánh 1: nếu t > 15 thì dừng. Cắt nhánh 2: nếu t cộng với tổng mọi số còn lại vẫn nhỏ hơn 15 thì dừng. Có đúng hai tập con: {7, 8} và {3, 5, 7}. Nếu dãy có số âm, cả hai điều kiện đều hỏng: tổng đang vượt 15 vẫn có thể giảm về 15 nhờ một số âm, và tổng mọi số còn lại không còn là mức tăng tối đa, vì bỏ các số âm đi sẽ được nhiều hơn. Điều kiện 2 sửa được bằng cách chỉ cộng các số dương còn lại, điều kiện 1 sửa bằng cách tính thêm tổng các số âm còn lại. Bài học: cắt nhánh chỉ an toàn khi bạn chứng minh được nhánh bị cắt chắc chắn không có nghiệm.",
+      "en": "State: we are looking at the i-th number and the current sum is t. Choices: take the i-th number or skip it. Prune 1: stop if t > 15. Prune 2: stop if t plus the sum of all remaining numbers is still below 15. There are exactly two subsets: {7, 8} and {3, 5, 7}. With negative numbers both conditions fail: a sum above 15 could still come back down to 15, and the sum of all remaining numbers is no longer the largest possible gain, since skipping the negative ones gives more. Condition 2 can be repaired by adding only the remaining positive numbers, and condition 1 by also accounting for the sum of the remaining negative ones. The lesson: pruning is safe only when you can prove that the branch you cut contains no solution."
+    }
+  },
   {
     "id": "L17-E1",
     "lesson": "17-tu-duy-greedy",
@@ -287,7 +533,42 @@
       "en": "Strategy: always drive as far as possible, stopping at the last station within range D. Exchange proof: let g be greedy's first stop and S an optimal solution with first stop f. Since greedy goes furthest, f is no further than g, so from g you can reach at least as far as from f. Replacing f by g in S keeps it valid with the same number of stops. Repeating for later stops transforms S into the greedy solution without increasing the count. Hence greedy is optimal."
     }
   },
-
+  {
+    "id": "L18-E1",
+    "lesson": "18-khi-nao-greedy-that-bai",
+    "topic": "Greedy",
+    "difficulty": "medium",
+    "statement": {
+      "vi": "Ba lô chứa tối đa 10 kg. Có ba món, mỗi món chỉ lấy nguyên hoặc bỏ: món A nặng 6 kg giá trị 60, món B và món C mỗi món nặng 5 kg giá trị 45. Chiến thuật tham lam: luôn lấy món có giá trị trên mỗi kg cao nhất còn vừa. Nó cho kết quả bao nhiêu, và kết quả tối ưu là bao nhiêu? Vì sao chiến thuật này hỏng?",
+      "en": "A bag holds at most 10 kg. There are three items, each taken whole or not at all: A weighs 6 kg and is worth 60, while B and C each weigh 5 kg and are worth 45. The greedy strategy always takes the item with the highest value per kg that still fits. What total does it reach, what is the optimum, and why does the strategy fail?"
+    },
+    "hint": {
+      "vi": "Tính giá trị trên mỗi kg của từng món. Sau khi lấy món đầu tiên, để ý phần sức chứa bị bỏ trống.",
+      "en": "Compute the value per kg of each item. After the first pick, look at the capacity left unused."
+    },
+    "solution": {
+      "vi": "Món A đạt 10 mỗi kg, món B và C đạt 9 mỗi kg, nên tham lam lấy A trước. Còn lại 4 kg, không món nào vừa, tổng giá trị là 60. Lời giải tối ưu là lấy B và C: vừa đủ 10 kg, giá trị 90. Tham lam hỏng vì tỉ lệ giá trị trên mỗi kg không tính tới phần sức chứa bị bỏ phí: chọn A khiến 4 kg không dùng được. Tính chất \"lựa chọn tham lam an toàn\" bị vi phạm, vì lời giải tối ưu duy nhất không chứa A. Đáng chú ý: nếu được phép cắt món đồ để lấy một phần, chính chiến thuật này lại tối ưu. Thay đổi một giả thiết là đủ để đổi từ đúng thành sai.",
+      "en": "A is worth 10 per kg, B and C are worth 9 per kg, so greedy takes A first. That leaves 4 kg, nothing else fits, and the total is 60. The optimum is B and C: exactly 10 kg, worth 90. Greedy fails because value per kg ignores wasted capacity: choosing A leaves 4 kg unusable. The \"greedy choice is safe\" property is violated, since the only optimal solution does not contain A. It is worth noting that if you were allowed to cut items and take a fraction, this very strategy would be optimal. Changing one assumption is enough to turn right into wrong."
+    }
+  },
+  {
+    "id": "L18-E2",
+    "lesson": "18-khi-nao-greedy-that-bai",
+    "topic": "Greedy",
+    "difficulty": "hard",
+    "statement": {
+      "vi": "Một hệ tiền có mệnh giá nhỏ nhất là 1, và mỗi mệnh giá đều là ước của mệnh giá liền sau, chẳng hạn 1, 5, 10, 50. Chứng minh rằng với hệ như vậy, tham lam luôn dùng ít tờ nhất. Vì sao chứng minh này không áp dụng được cho hệ 1, 3, 4?",
+      "en": "A coin system has smallest value 1, and each value divides the next one, for example 1, 5, 10, 50. Prove that in such a system greedy always uses the fewest coins. Why does the proof not apply to the system 1, 3, 4?"
+    },
+    "hint": {
+      "vi": "Trong một cách trả tối ưu, có thể có bao nhiêu tờ của một mệnh giá trước khi đổi được chúng lấy một tờ lớn hơn? Từ đó chặn trên tổng của mọi tờ nhỏ hơn mệnh giá lớn nhất.",
+      "en": "In an optimal payment, how many coins of one value can there be before you could swap them for a single larger coin? Use this to bound the total of all coins below the largest value."
+    },
+    "solution": {
+      "vi": "Gọi các mệnh giá là c1 = 1 < c2 < ... < ck, trong đó mỗi số chia hết số sau. Xét một cách trả tối ưu. Với mỗi i < k, số tờ mệnh giá ci phải ít hơn c(i+1)/ci, vì nếu có đủ chừng đó tờ thì đổi chúng lấy một tờ c(i+1) sẽ ít tờ hơn, mâu thuẫn. Vậy tổng của mọi tờ nhỏ hơn ck nhiều nhất là tổng của (c(i+1)/ci − 1) × ci = c(i+1) − ci với i từ 1 tới k−1, bằng ck − c1, nhỏ hơn ck. Do đó phần trả bằng các tờ nhỏ luôn dưới ck, nghĩa là cách tối ưu phải dùng đúng số tờ ck nhiều nhất có thể, chính là lựa chọn của tham lam. Lặp lại lập luận với số tiền còn lại và các mệnh giá nhỏ hơn. Với hệ 1, 3, 4 thì 3 không chia hết 4 nên không đổi được các tờ 3 lấy một tờ 4, bước đổi tờ sụp đổ, và quả thật tham lam sai ở 6 đồng. Lưu ý đây là điều kiện đủ chứ không cần: hệ 1, 2, 5 có 2 không chia hết 5 mà tham lam vẫn đúng, nhưng phải chứng minh bằng cách khác.",
+      "en": "Let the values be c1 = 1 < c2 < ... < ck, each dividing the next. Take an optimal payment. For each i < k, the number of coins of value ci must be less than c(i+1)/ci, because that many of them could be swapped for a single c(i+1), using fewer coins, a contradiction. So all coins below ck together are worth at most the sum of (c(i+1)/ci − 1) × ci = c(i+1) − ci for i from 1 to k−1, which equals ck − c1, less than ck. Hence the part paid in smaller coins is always below ck, meaning an optimal payment must use as many ck coins as possible, which is exactly the greedy choice. Repeat the argument with the remaining amount and the smaller values. In the system 1, 3, 4, the value 3 does not divide 4, so coins of 3 cannot be swapped for a 4, the swapping step collapses, and greedy does fail at 6. Note that the condition is sufficient but not necessary: in the system 1, 2, 5 the value 2 does not divide 5 and greedy is still optimal, but that needs a different proof."
+    }
+  },
   {
     "id": "L19-E1",
     "lesson": "19-quy-hoach-dong",

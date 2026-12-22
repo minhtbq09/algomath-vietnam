@@ -12,7 +12,7 @@ Vietnamese lives at `/vi/`, English at `/en/`.
 | --- | --- |
 | Lessons | 20, in Vietnamese and English, grouped into 5 chapters |
 | Interactive simulations | 10, all step-forward, step-back and self-explaining |
-| Exercises | 44, bilingual, each with a hint and a worked solution |
+| Exercises | 60, bilingual, each with a hint and a worked solution |
 | Workshops | 3 session plans with agendas and pre/post-test structure |
 
 Every lesson follows the same six steps: an opening problem, the mathematical idea behind it, how that idea becomes an algorithm, a simulation, pseudocode and Python, then exercises.
@@ -136,7 +136,7 @@ The state colour palette is declared once, as `STATE_COLOR` in `src/algorithms/t
 | Vietnamese lessons | 20 / 20 | complete |
 | English lessons | 20 / 20 | complete |
 | Simulations | 10 / 10 | complete |
-| Exercises | 44 / 60 | lessons 08, 09, 12, 14, 15 and 18 still have none |
+| Exercises | 60 / 60 | every lesson has at least two |
 
 ## Measuring impact
 
@@ -152,7 +152,7 @@ Team and advisor details live in `content/about.json` and appear on the About pa
 
 ## Tooling note
 
-The website infrastructure, simulation engine and interface were developed with the help of AI tools. The curriculum, lessons and exercises were written by the project team, who are responsible for their content.
+The website infrastructure, simulation engine and interface were developed with the help of AI tools. The curriculum, lessons and exercises were written by the project team, who are responsible for their content, except for the 16 exercises for lessons 08, 09, 12, 14, 15 and 18, which were drafted with AI assistance.
 
 If this project is submitted to a competition or programme with rules about AI tool use, read those rules and disclose accordingly.
 
