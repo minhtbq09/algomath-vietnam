@@ -78,7 +78,7 @@ function buildQueens(input: QueensInput): Frame<QueensState>[] {
 
   push(null, null, {
     vi: `Bàn cờ ${n}×${n}. Mỗi cột phải có đúng một quân hậu, vì hai quân cùng cột ăn nhau. Ta đặt lần lượt từ cột 1 sang phải.`,
-    en: `An ${n}×${n} board. Each column holds exactly one queen, since two queens in a column attack each other. We fill the columns left to right.`,
+    en: `${n === 8 || n === 11 ? 'An' : 'A'} ${n}×${n} board. Each column holds exactly one queen, since two queens in a column attack each other. We fill the columns left to right.`,
   }, 0);
 
   const attacks = (r: number, c: number): boolean => {
@@ -123,8 +123,8 @@ function buildQueens(input: QueensInput): Frame<QueensState>[] {
 
       rows.push(r);
       push([r, c], null, {
-        vi: `Hàng ${r + 1} ở cột ${c + 1} an toàn. Đặt quân xuống và đi tiếp sang cột ${c + 2}. Vùng tô nhạt là các ô đã bị khống chế.`,
-        en: `Row ${r + 1} in column ${c + 1} is safe. Place the queen and move on to column ${c + 2}. The shaded cells are now under attack.`,
+        vi: `Hàng ${r + 1} ở cột ${c + 1} an toàn. ${c + 1 < n ? `Đặt quân xuống và đi tiếp sang cột ${c + 2}. Vùng tô nhạt là các ô đã bị khống chế.` : `Đặt quân xuống. Đây là cột cuối cùng, nên bàn cờ đã đủ ${n} quân.`}`,
+        en: `Row ${r + 1} in column ${c + 1} is safe. ${c + 1 < n ? `Place the queen and move on to column ${c + 2}. The shaded cells are now under attack.` : `Place the queen. This is the last column, so the board now has all ${n} queens.`}`,
       }, 5);
 
       place(c + 1);
