@@ -575,13 +575,13 @@
     "topic": "Quy hoạch động",
     "difficulty": "easy",
     "statement": {
-      "vi": "Trong mô phỏng bảng DP, tìm một ô có giá trị 0 dù nó không phải ô bị chặn. Giải thích vì sao.",
-      "en": "In the DP table simulation, find a cell whose value is 0 even though it is not blocked. Explain why."
+      "vi": "Mở mô phỏng bảng DP và giả sử chặn thêm ô ở hàng 1, cột 5. Những ô nào sẽ có giá trị 0 dù không bị chặn? Giải thích vì sao.",
+      "en": "Open the DP table simulation and suppose the cell in row 1, column 5 is also blocked. Which cells will hold 0 even though they are not blocked? Explain why."
     },
-    "hint": { "vi": "Ô đó bị các ô chặn cắt đứt khỏi mọi đường từ góc trên trái.", "en": "That cell is cut off from the top-left corner by the blocked cells." },
+    "hint": { "vi": "Chỉ được đi sang phải hoặc xuống dưới. Muốn tới một ô ở hàng 1 thì phải đi qua những ô nào?", "en": "You may only move right or down. Which cells must you pass through to reach a cell in row 1?" },
     "solution": {
-      "vi": "Một ô mang giá trị 0 mà không bị chặn nghĩa là mọi đường tới nó đều phải đi qua ô bị chặn, nên không đường nào tồn tại. Bảng DP tự phát hiện điều này mà không cần kiểm tra riêng: tổng của các ô nguồn đều bằng 0 thì kết quả bằng 0.",
-      "en": "An unblocked cell holding 0 means every path to it must pass through a blocked cell, so no path exists. The DP table detects this on its own without a special check: if all source cells are 0, the sum is 0."
+      "vi": "Đó là hai ô ở hàng 1, cột 6 và cột 7. Vì chỉ được đi sang phải hoặc xuống dưới, cách duy nhất tới một ô ở hàng 1 là đi thẳng dọc hàng này từ góc trên trái, và đường đó đã bị chặn ở cột 5. Các ô ở hàng dưới vẫn tới được bằng cách đi vòng xuống, nên không bằng 0. Bảng DP tự phát hiện điều này mà không cần kiểm tra riêng: tổng của các ô nguồn đều bằng 0 thì kết quả bằng 0.",
+      "en": "They are the two cells in row 1, columns 6 and 7. Since you may only move right or down, the only way to reach a cell in row 1 is straight along that row from the top-left corner, and that route is now blocked at column 5. Cells in lower rows can still be reached by going down and around, so they are not 0. The DP table detects this on its own without a special check: if all source cells are 0, the sum is 0."
     }
   },
   {

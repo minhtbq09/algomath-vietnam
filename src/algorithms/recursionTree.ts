@@ -107,7 +107,7 @@ function buildRecTree(input: RecTreeInput): Frame<RecTreeState>[] {
     push(key, {
       vi: `Gọi fib(${k}). Chưa tính được ngay, phải mở hai nhánh con fib(${k - 1}) và fib(${k - 2}).`,
       en: `Call fib(${k}). Not directly computable, so it opens two branches, fib(${k - 1}) and fib(${k - 2}).`,
-    }, 4);
+    }, 5);
 
     const a = visit(k - 1, depth + 1, key);
     const b = visit(k - 2, depth + 1, key);
