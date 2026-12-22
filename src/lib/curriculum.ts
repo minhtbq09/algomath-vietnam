@@ -67,7 +67,7 @@ export const LESSONS: LessonMeta[] = [
   {
     slug: '07-sang-eratosthenes', number: 7, chapter: 2, minutes: 12, viz: 'sieve',
     title: { vi: 'Số nguyên tố và sàng Eratosthenes', en: 'Primes and the sieve of Eratosthenes' },
-    mathIdea: { vi: 'Mọi hợp số đều có ước nguyên tố nhỏ hơn căn bậc hai của nó', en: 'Every composite has a prime factor below its square root' },
+    mathIdea: { vi: 'Mọi hợp số đều có ước nguyên tố nhỏ hơn hoặc bằng căn bậc hai của nó', en: 'Every composite has a prime factor less than or equal to its square root' },
     algorithm: { vi: 'Sàng Eratosthenes', en: 'Sieve of Eratosthenes' },
   },
   {
