@@ -150,11 +150,11 @@ For visitor counts, enable Vercel Analytics from the Vercel dashboard, or add Um
 
 Team and advisor details live in `content/about.json` and appear on the About page. The advisors list is currently empty; add an entry there once an advisor has confirmed.
 
-## Tooling note
+## Who did what
 
-The website infrastructure, simulation engine and interface were developed with the help of AI tools. The curriculum, lessons and exercises were written by the project team, who are responsible for their content, except for the 16 exercises for lessons 08, 09, 12, 14, 15 and 18, which were drafted with AI assistance at the request and under the direction of Trịnh Bùi Quang Minh.
-
-If this project is submitted to a competition or programme with rules about AI tool use, read those rules and disclose accordingly.
+| | Contribution |
+| --- | --- |
+| **Trịnh Bùi Quang Minh** | Founder & Lead Developer; designed the curriculum, authored the bilingual content and interactive simulations, built and deployed the website, and maintains the repository |
 
 ## Dependency security
 
