@@ -88,7 +88,7 @@ This is the part you will touch regularly. It all lives under `content/` and nee
 | Button labels, menus, page headings | `src/i18n/dictionary.ts` |
 | Exercise topic names in English | `src/i18n/topics.ts` |
 
-See [docs/adding-a-lesson.md](docs/adding-a-lesson.md) for how to add a new lesson.
+See [docs/them-bai-hoc.md](docs/them-bai-hoc.md) for how to add a new lesson.
 
 Lesson files are MDX, meaning ordinary Markdown with a few extras: LaTeX between dollar signs for mathematics, `<Note>…</Note>` for a highlighted aside, and `<Viz name="bfs" />` to embed a simulation.
 
@@ -148,7 +148,7 @@ For visitor counts, enable Vercel Analytics from the Vercel dashboard, or add Um
 
 ## Team
 
-Team and advisor details live in `content/about.json` and appear on the About page. Fill in the real names where the file still reads `TÊN NGƯỜI HỖ TRỢ KỸ THUẬT` and `CHƯA XÁC NHẬN` before publishing.
+Team and advisor details live in `content/about.json` and appear on the About page. The advisors list is currently empty; add an entry there once an advisor has confirmed.
 
 ## Tooling note
 
