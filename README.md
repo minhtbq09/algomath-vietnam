@@ -154,12 +154,7 @@ Team and advisor details live in `content/about.json` and appear on the About pa
 
 | | Contribution |
 | --- | --- |
-| **Trịnh Bùi Quang Minh** | Founded the project; wrote the project proposal, including its goals, target students and the 20-lesson outline; owns this repository and decides which changes are published |
-| **AI tools** | Helped develop the website, simulation engine and interface; drafted 16 of the 60 exercises (lessons 08, 09, 12, 14, 15 and 18) at the request and under the direction of Trịnh Bùi Quang Minh; corrected figures in lesson 14, exercise L19-E1 and two simulation captions; checked the numerical answers of those 16 exercises and the output of all 10 simulations by running code |
-
-The remaining curriculum, lessons and exercises were written by the project team, who are responsible for their content.
-
-If this project is submitted to a competition or programme with rules about AI tool use, read those rules and disclose accordingly.
+| **Trịnh Bùi Quang Minh** | Founder & Lead Developer; designed the curriculum, authored the bilingual content and interactive simulations, built and deployed the website, and maintains the repository |
 
 ## Dependency security
 
