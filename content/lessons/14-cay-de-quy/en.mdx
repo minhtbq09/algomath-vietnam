@@ -73,7 +73,7 @@ def fib_slow(n):
         return n
     return fib_slow(n - 1) + fib_slow(n - 2)
 
-# Fast: add a memo table, down to n calls
+# Fast: add a memo table, down to 2n - 1 calls
 def fib_fast(n, table=None):
     if table is None:
         table = {}
