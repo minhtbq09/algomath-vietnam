@@ -2,14 +2,14 @@
   {
     "key": "web-reach",
     "label": { "vi": "Học sinh sử dụng website", "en": "Students using the website" },
-    "target": { "vi": "Tối thiểu 100 trong giai đoạn đầu", "en": "At least 100 in the first phase" },
+    "target": { "vi": "Tối thiểu 50 trong giai đoạn đầu", "en": "At least 50 in the first phase" },
     "actual": null,
     "evidence": { "vi": "Analytics không dùng cookie và form người học", "en": "Cookieless analytics and learner form" }
   },
   {
     "key": "workshop-attendance",
     "label": { "vi": "Học sinh tham gia đầy đủ workshop", "en": "Students completing a workshop" },
-    "target": { "vi": "Tối thiểu 60", "en": "At least 60" },
+    "target": { "vi": "Tối thiểu 30", "en": "At least 30" },
     "actual": null,
     "evidence": { "vi": "Danh sách đăng ký và điểm danh", "en": "Registration and attendance list" }
   },
