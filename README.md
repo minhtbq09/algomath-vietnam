@@ -155,7 +155,7 @@ Team and advisor details live in `content/about.json` and appear on the About pa
 | --- | --- |
 | **Trịnh Bùi Quang Minh** | Founder; designed the curriculum, wrote the 20 lessons and 60 exercises, directed the development of the website and simulations, and maintains the repository |
 
-*Note: AI tools assisted in the website development process to a limited extent—specifically for error checking and providing code for certain exercises—under the supervision of Trinh Bui Quang Minh.*
+*Note: Quang Minh wrote all 60 exercises. AI tools were used to add them to the repository, check for errors, and provide code for certain exercises, under his supervision.*
 
 ## Dependency security
 
