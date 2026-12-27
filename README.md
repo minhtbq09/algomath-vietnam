@@ -2,6 +2,8 @@
 
 A free, bilingual learning site that connects Mathematical Olympiad thinking to computer science, written for students in grades 9 to 11.
 
+**Live site:** https://minhtbq09.github.io/algomath-vietnam/en/
+
 The premise: students who already know induction, invariants, congruences and counting are not missing a new ability when they meet algorithms. They are missing a second language for what they already understand. Every lesson starts from a familiar mathematics problem and ends with runnable code.
 
 Vietnamese lives at `/vi/`, English at `/en/`.
@@ -142,7 +144,7 @@ The state colour palette is declared once, as `STATE_COLOR` in `src/algorithms/t
 
 The website collects no personal data. Sign-ups and surveys run through external Google Forms.
 
-For pre-tests and post-tests, use an anonymous code pre-printed on the sheet, such as `W1-042`, rather than asking for names. The two papers can then be matched to measure each student's progress without storing anyone's identity. This is worth stating explicitly in the impact report; it is a deliberate research-ethics choice, not an oversight.
+For pre-tests and post-tests, use an anonymous code pre-printed on the sheet, such as `W1-042`, rather than asking for names. The two papers can then be matched to measure each student's progress without storing anyone's identity. This is a deliberate choice to protect students' privacy.
 
 For visitor counts, enable Vercel Analytics from the Vercel dashboard, or add Umami. Neither uses cookies.
 
@@ -155,11 +157,11 @@ Team and advisor details live in `content/about.json` and appear on the About pa
 | --- | --- |
 | **Trịnh Bùi Quang Minh** | Founder; designed the curriculum, wrote the 20 lessons and 60 exercises, directed the development of the website and simulations, and maintains the repository |
 
-*Note: Quang Minh wrote all 60 exercises. AI tools were used to add them to the repository, check for errors, and provide code for certain exercises, under his supervision.*
+*Note on AI use: Quang Minh wrote all 60 exercises. Under his direction, AI tools were used to add the exercises to the repository, check for errors, provide code for certain exercises, and help develop the website and simulation engine.*
 
 ## Dependency security
 
-The versions in `package.json` were current with published security advisories at handover. If `npm install` later warns that a dependency is deprecated or vulnerable, upgrade that package to its latest patch release and rebuild:
+The versions in `package.json` were last checked against published security advisories in December 2026. If `npm install` later warns that a dependency is deprecated or vulnerable, upgrade that package to its latest patch release and rebuild:
 
 ```bash
 npm install <package>@latest
