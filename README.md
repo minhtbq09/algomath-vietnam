@@ -4,6 +4,9 @@ A free, bilingual learning site that connects Mathematical Olympiad thinking to 
 
 **Live site:** https://minhtbq09.github.io/algomath-vietnam/en/
 
+<img width="458" height="437" alt="image" src="https://github.com/user-attachments/assets/df3f183c-6296-4310-9d40-96d2039efde4" />
+
+
 The premise: students who already know induction, invariants, congruences and counting are not missing a new ability when they meet algorithms. They are missing a second language for what they already understand. Every lesson starts from a familiar mathematics problem and ends with runnable code.
 
 Vietnamese lives at `/vi/`, English at `/en/`.
