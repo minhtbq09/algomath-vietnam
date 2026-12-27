@@ -20,7 +20,7 @@
   "repoUrl": "https://github.com/minhtbq09/algomath-vietnam",
   "contactEmail": "quangminh060609@gmail.com",
   "toolingNote": {
-    "vi": "Cảm ơn đã theo dõi",
-    "en": "Thank you for following"
+    "vi": "Minh viết toàn bộ 60 bài tập. Dưới sự chỉ đạo của Minh, công cụ AI được dùng để thêm bài tập vào repo, kiểm tra lỗi, cung cấp code cho một số bài tập, và hỗ trợ phát triển website cùng hệ thống mô phỏng.",
+    "en": "Minh wrote all 60 exercises. Under his direction, AI tools were used to add the exercises to the repository, check for errors, provide code for certain exercises, and help develop the website and simulation engine."
   }
 }
