@@ -59,8 +59,8 @@ function buildEuclid(input: EuclidInput): Frame<EuclidState>[] {
   frames.push({
     state: { a, b: 0, rows: rows.map((x) => ({ ...x })), cursor: rows.length - 1, gcd: a },
     explain: {
-      vi: `Phần dư đã bằng 0. Số bị chia cuối cùng là ${a}, đó chính là ƯCLN.`,
-      en: `The remainder is now 0. The last dividend is ${a}, which is the gcd.`,
+      vi: `Phần dư đã bằng 0. Số chia cuối cùng là ${a}, đó chính là ƯCLN.`,
+      en: `The remainder is now 0. The last divisor is ${a}, which is the gcd.`,
     },
     line: 4,
   });
